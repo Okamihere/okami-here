@@ -1,0 +1,13 @@
+{
+  "name": "okami-here-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio de Okami Here — designer gráfico e artista 3D (site estático, sem build).",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node tests/check.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

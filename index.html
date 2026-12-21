@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Okami Here — Designer gráfico &amp; artista 3D</title>
+<meta name="description" content="Portfólio de Okami Here, designer gráfico e artista 3D: identidade visual, branding, design gráfico, social media, web design, modelagem, renders e animações 3D.">
+<meta property="og:title" content="Okami Here — Designer gráfico &amp; artista 3D">
+<meta property="og:description" content="Galeria digital: identidade visual, branding, design gráfico, 3D e experimentos.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e9e6dc">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M10 44 L20 14 L28 30 L36 12 L46 32 L54 20 L50 46 L38 52 L26 50Z' fill='%23d98a4a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;0,800;0,900;1,800&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="loader" aria-hidden="true"><span class="loader-mark">Okami Here</span><span class="loader-line"></span></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-ret"></span></div>
+<a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+<header class="site-header" id="siteHeader">
+  <button class="signature" data-go="home" aria-label="Okami Here — início">Okami <em>Here</em></button>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+  <nav class="main-nav" id="mainNav" aria-label="Principal">
+    <button data-go="home" data-nav="home" data-i18n="nav.home">Início</button>
+    <button data-go="projetos" data-nav="projetos" data-i18n="nav.projects">Projetos</button>
+    <button data-go="experimentos" data-nav="experimentos" data-i18n="nav.experiments">Experimentos</button>
+    <button data-go="sobre" data-nav="sobre" data-i18n="nav.about">Sobre</button>
+    <button data-go="contato" data-nav="contato" data-i18n="nav.contact">Contato</button>
+  </nav>
+  <div class="header-controls">
+    <button class="ctl-btn" id="langBtn" aria-label="Change language / Mudar idioma">EN</button>
+    <button class="ctl-btn" id="themeBtn" aria-label="Alternar tema claro/escuro">
+      <svg class="theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="theme-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ============ HOME ============ -->
+<section class="page is-active" id="page-home" aria-label="Início">
+  <div class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="disc-wrap" data-parallax="0.1" aria-hidden="true">
+      <svg class="disc-ring-text" viewBox="0 0 200 200"><defs><path id="ringPath" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"/></defs><text><textPath href="#ringPath">OKAMI HERE • DESIGN • FRONT-END • 3D • PORTFOLIO • OKAMI HERE • DESIGN • FRONT-END • 3D •</textPath></text></svg>
+      <div class="chrome-disc"><span class="disc-hole"></span><span class="disc-sparkle s1"></span><span class="disc-sparkle s2"></span></div>
+    </div>
+    <p class="hud hud-tl" aria-hidden="true">OKH—002<br>DREAM STATE</p>
+    <p class="hud hud-tr" aria-hidden="true">PORTFOLIO.SYS<br>BRASIL / 2026</p>
+    <svg class="hud-reticle" data-parallax="-0.16" viewBox="0 0 90 90" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="45" cy="45" r="26"/><circle cx="45" cy="45" r="2.4" fill="currentColor" stroke="none"/><path d="M45 4v18M45 68v18M4 45h18M68 45h18M45 24v8M45 58v8M24 45h8M58 45h8"/></svg>
+    <p class="hud hud-bl" aria-hidden="true"><span class="barcode"></span> 002</p>
+    <p class="hud hud-br" aria-hidden="true">IMAGENS QUE<br>CONECTAM MARCAS<br>&amp; PÚBLICOS</p>
+    <p class="micro-col" aria-hidden="true">DISCIPLINAS: BRANDING / UI-UX / FRONT-END<br>FERRAMENTAS: FIGMA · BLENDER · PHOTOSHOP · ILLUSTRATOR<br>STATUS: DISPONÍVEL P/ FREELANCE<br>CAT. OKH—002 · BRASIL / 2026</p>
+    <a class="hexbadge hb-pink hexlink" href="https://www.instagram.com/okamihere" target="_blank" rel="noopener" aria-label="Instagram de Okami Here (@okamihere)"><span><img src="assets/instagram-avatar.jpg" alt=""></span><i class="prompt"></i></a>
+    <div class="hero-inner wrap">
+      <h1 class="hero-title reveal">Okami <em>Here</em></h1>
+      <p class="hero-sub reveal" data-i18n="hero.sub">Imagens com calma, luz e intenção — identidade visual, design gráfico e mundos em 3D feitos para serem olhados devagar.</p>
+      <p class="availability reveal"><span class="avail-dot" aria-hidden="true"></span><span id="availTextHome"></span></p>
+      <div class="hero-actions reveal">
+        <button class="btn btn-primary" data-go="projetos"><span class="btn-label" data-i18n="hero.cta1">Ver os projetos</span></button>
+        <button class="btn btn-ghost" data-go="contato"><span class="btn-label" data-i18n="hero.cta2">Solicitar um orçamento</span></button>
+      </div>
+      <p class="press-start" aria-hidden="true">press start</p>
+    </div>
+    <span class="hero-scroll" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M5 8l7 6 7-6"/><path d="M5 14l7 6 7-6"/></svg></span>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track">
+    <span>design gráfico — branding — ui/ux — front-end — social media — thumbnails — banners — 3d — motion —&nbsp;</span><span>design gráfico — branding — ui/ux — front-end — social media — thumbnails — banners — 3d — motion —&nbsp;</span>
+  </div></div>
+
+  <div class="wrap section-block">
+    <div class="section-head reveal">
+      <span class="hud-tag" aria-hidden="true">/001</span>
+      <h2 data-i18n="reel.title">Showreel</h2>
+      <p data-i18n="reel.note">Reel 2026 — seleção de renders e projetos recentes.</p>
+    </div>
+    <!-- SHOWREEL: troque esta sequência por um <video> quando tiver o arquivo:
+         <video controls poster="assets/projects/echotera.jpg" src="assets/showreel.mp4"></video> -->
+    <figure class="showreel deck reveal" id="showreel">
+      <div class="deck-head">
+        <span class="rec-dot" aria-hidden="true"></span>
+        <span class="deck-station">OKH-FM 99.9 — REEL_2026</span>
+        <span class="deck-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="deck-screen">
+        <img class="reel-slide is-on" src="assets/projects/agua-icon.jpg" alt="Coelhinho de Okami em bola de discoteca — Água-mar" data-title="Água-mar" data-cat-pt="RENDER 3D — BLENDER" data-cat-en="3D RENDER — BLENDER">
+        <img class="reel-slide" src="assets/projects/okami-texto1.jpg" alt="Okami — texto 3D cromado, de Okami Here" loading="lazy" data-title="Okami — texto 3D" data-cat-pt="TIPOGRAFIA 3D" data-cat-en="3D TYPOGRAPHY">
+        <img class="reel-slide fit-contain" src="assets/projects/camada-banner.jpg" alt="Camada Perdida — TV de tubo com terminal verde" loading="lazy" data-title="Camada Perdida" data-cat-pt="MODELAGEM 3D" data-cat-en="3D MODELLING">
+        <img class="reel-slide" src="assets/projects/echotera.jpg" alt="ECHOTERA — UI Website, de Okami Here" loading="lazy" data-title="ECHOTERA" data-cat-pt="UI/UX — WEB DESIGN" data-cat-en="UI/UX — WEB DESIGN">
+        <span class="reel-file" aria-hidden="true">REEL_2026 — SELECT</span>
+        <button class="reel-arrow reel-prev" id="reelPrev" aria-label="Slide anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="reel-arrow reel-next" id="reelNext" aria-label="Próximo slide"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <figcaption class="deck-bar">
+        <button class="reel-btn" id="reelBtn" aria-pressed="false"><span id="reelBtnLabel" data-i18n="reel.play">Reproduzir sequência</span></button>
+        <div class="reel-caption" id="reelCaption">
+          <span class="reel-cap-cat" id="reelCapCat">RENDER 3D — BLENDER</span>
+          <strong class="reel-cap-title" id="reelCapTitle">Água-mar</strong>
+        </div>
+        <div class="reel-segments" id="reelSegments" role="group" aria-label="Slides"></div>
+        <span class="reel-time" id="reelTime" aria-hidden="true">00:00:00</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap section-block">
+    <div class="section-head reveal">
+      <span class="hud-tag" aria-hidden="true">/002</span>
+      <h2 data-i18n="featured.title">Projetos em destaque</h2>
+      <button class="text-link" data-go="projetos" data-i18n="featured.all">Ver todos os projetos →</button>
+    </div>
+    <div class="featured-grid" id="featuredGrid"></div>
+  </div>
+
+  <div class="wrap section-block">
+    <div class="section-head reveal"><span class="hud-tag" aria-hidden="true">/003</span><h2 data-i18n="disciplines.title">O que eu faço</h2></div>
+    <ul class="discipline-list reveal" id="disciplineList"></ul>
+  </div>
+
+  <div class="cta-band reveal">
+    <p class="cta-text" data-i18n="cta.text">Tem uma ideia, uma marca ou um mundo para construir?</p>
+    <button class="btn btn-primary" data-go="contato"><span class="btn-label" data-i18n="cta.btn">Pedir um orçamento</span></button>
+  </div>
+</section>
+
+<!-- ============ PROJETOS ============ -->
+<section class="page" id="page-projetos" aria-label="Projetos" data-word="works">
+  <div class="wrap section-block page-top">
+    <h1 class="page-title" data-i18n="nav.projects">Projetos</h1>
+    <p class="page-lead" data-i18n="projects.lead">Identidade visual, branding, design gráfico, social media, web design, modelagem, renders e animações 3D — incluindo projetos pessoais. Toque numa obra para ver detalhes, ferramentas e, quando houver, comparador antes/depois e modelo 3D interativo.</p>
+    <p class="demo-note" data-i18n="projects.demoNote">As imagens atuais são demonstrativas (seladas com “Exemplo”) e serão substituídas pelas suas obras reais.</p>
+    <p style="margin:20px 0 0"><a class="sticker" href="https://www.behance.net/okamihere" target="_blank" rel="noopener">behance completo — okh</a></p>
+    <div class="gallery" id="projectGallery"></div>
+  </div>
+</section>
+
+<!-- ============ EXPERIMENTOS ============ -->
+<section class="page" id="page-experimentos" aria-label="Experimentos" data-word="labs">
+  <div class="wrap section-block page-top">
+    <h1 class="page-title" data-i18n="nav.experiments">Experimentos</h1>
+    <p class="page-lead" data-i18n="experiments.lead">Um espaço sem cliente e sem pauta: imagens, vídeos e modelos 3D em estado de estudo. Misture, erre, repita.</p>
+    <div class="gallery gallery-alt" id="experimentGallery"></div>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section class="page" id="page-sobre" aria-label="Sobre" data-word="about">
+  <div class="wrap section-block page-top about-grid">
+    <div class="about-photo reveal">
+      <img class="about-photo-img" src="assets/retrato.jpg" alt="Okami Here">
+      <p class="photo-caption" data-i18n="about.photoCaption">Recorte do Currículo Criativo publicado no Behance.</p>
+      <p style="margin:14px 0 0"><a class="sticker sobre-ig" href="https://www.instagram.com/okamihere" target="_blank" rel="noopener"><img src="assets/instagram-avatar.jpg" alt="">@okamihere — instagram</a></p>
+    </div>
+    <div class="reveal">
+      <h1 class="page-title">Okami <em>Here</em></h1>
+      <p class="about-lead" data-i18n="about.lead">Designer gráfico e artista 3D. Trabalho na fronteira entre o impresso e o digital: marcas com identidade forte, imagens com direção de arte e cenas 3D com luz cinematográfica.</p>
+      <p data-i18n="about.body1">Este texto é um ponto de partida editável em js/data.js / js/app.js (chave about.body1). Substitua pela sua trajetória real: formação, tempo de experiência, tipos de projeto e processo de trabalho. Nada aqui foi inventado — o que não veio de você está marcado como substituível.</p>
+      <p data-i18n="about.body2">Gosto de telas limpas, tipografia expressiva e movimento com intenção. Se o trabalho pede silêncio, eu desenho silêncio; se pede espetáculo, construo a cena.</p>
+      <h2 class="sub-title" data-i18n="about.experience">Experiência</h2>
+      <ol class="exp-list" id="experienceList"></ol>
+      <h2 class="sub-title" data-i18n="about.tools">Ferramentas</h2>
+      <ul class="chip-list" id="toolsList"></ul>
+      <h2 class="sub-title" data-i18n="about.hardSkills">Habilidades técnicas</h2>
+      <ul class="chip-list" id="hardList"></ul>
+      <h2 class="sub-title" data-i18n="about.languages">Idiomas</h2>
+      <ul class="chip-list" id="languageList"></ul>
+      <p class="demo-note" data-i18n="about.toolsNote">Confirme e ajuste a lista de ferramentas em js/data.js.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section class="page" id="page-contato" aria-label="Contato" data-word="hello">
+  <div class="wrap section-block page-top contact-grid">
+    <div class="reveal">
+      <h1 class="page-title" data-i18n="nav.contact">Contato</h1>
+      <p class="availability avail-big"><span class="avail-dot" aria-hidden="true"></span><span id="availTextContact"></span></p>
+      <p data-i18n="contact.intro">Conte sobre o seu projeto: o que é, para quando, e qualquer referência que ajude. Respondo com próximos passos e, se fizer sentido, um orçamento.</p>
+      <p class="form-notice" data-i18n="contact.noBackend">Este formulário ainda não tem serviço de envio configurado — nada é enviado ao clicar em enviar. Use o botão “Escrever por e-mail” para abrir o seu cliente de e-mail com a mensagem pronta, ou fale pelos canais abaixo.</p>
+      <div class="contact-links" id="contactLinks"></div>
+    </div>
+    <form class="quote-form reveal" id="quoteForm" novalidate>
+      <div class="field">
+        <label for="fName" data-i18n="form.name">Nome</label>
+        <input id="fName" name="name" type="text" autocomplete="name" required>
+        <p class="field-error" id="errName" hidden></p>
+      </div>
+      <div class="field">
+        <label for="fEmail" data-i18n="form.email">E-mail</label>
+        <input id="fEmail" name="email" type="email" autocomplete="email" required>
+        <p class="field-error" id="errEmail" hidden></p>
+      </div>
+      <div class="field">
+        <label for="fType" data-i18n="form.type">Tipo de projeto</label>
+        <select id="fType" name="type" required>
+          <option value="" data-i18n="form.typePlaceholder">Selecione…</option>
+          <option data-i18n="form.t1">Identidade visual / branding</option>
+          <option data-i18n="form.t2">Design gráfico</option>
+          <option data-i18n="form.t3">Social media</option>
+          <option data-i18n="form.t4">Web design</option>
+          <option data-i18n="form.t5">Modelagem / render 3D</option>
+          <option data-i18n="form.t6">Animação 3D</option>
+          <option data-i18n="form.t7">Outro</option>
+        </select>
+        <p class="field-error" id="errType" hidden></p>
+      </div>
+      <div class="field">
+        <label for="fDesc" data-i18n="form.desc">Descrição do projeto</label>
+        <textarea id="fDesc" name="desc" rows="6" required></textarea>
+        <p class="field-error" id="errDesc" hidden></p>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit"><span class="btn-label" data-i18n="form.send">Preparar mensagem</span></button>
+      <p class="form-status" id="formStatus" role="status"></p>
+      <a class="btn btn-ghost btn-block" id="mailtoBtn" href="#" hidden><span class="btn-label" data-i18n="form.mailto">Escrever por e-mail</span></a>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-sig">Okami <em>Here</em></p>
+    <a class="footer-ig" href="https://www.instagram.com/okamihere" target="_blank" rel="noopener" aria-label="Instagram de Okami Here (@okamihere)"><img src="assets/instagram-avatar.jpg" alt="">@okamihere<span>instagram</span></a>
+    <button class="mascot-btn" id="mascotBtn" aria-label="Mascote Okami — coelhinho" title="psst…">
+      <!-- MASCOTE: coelhinho autoral da Okami (avatar do Instagram). Troque o arquivo mantendo o nome. -->
+      <img class="mascot-img" src="assets/instagram-avatar.jpg" alt="">
+      <span class="mascot-bubble" id="mascotBubble" role="status"></span>
+    </button>
+    <nav class="footer-nav" aria-label="Rodapé">
+      <button data-go="projetos" data-i18n="nav.projects">Projetos</button>
+      <button data-go="experimentos" data-i18n="nav.experiments">Experimentos</button>
+      <button data-go="sobre" data-i18n="nav.about">Sobre</button>
+      <button data-go="contato" data-i18n="nav.contact">Contato</button>
+    </nav>
+    <p class="footer-big" data-parallax="0.07" aria-hidden="true">okami here</p>
+    <p class="footer-note" data-i18n="footer.note">© <span id="year"></span> Okami Here · Imagens demonstrativas identificadas como exemplo até a substituição pelas obras reais.</p>
+  </div>
+</footer>
+
+<dialog id="projectModal" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="Fechar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div id="modalContent"></div>
+  </div>
+</dialog>
+
+<div class="lvlhud" aria-hidden="true"><img class="lvl-bunny" src="assets/instagram-avatar.jpg" alt=""><div class="lvl-track"><span id="scrollProgress"></span></div><span class="lvl-label" id="lvlLabel">LV 0%</span></div>
+<p class="sr-only" role="status" id="liveRegion"></p>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

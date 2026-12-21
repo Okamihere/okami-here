@@ -1,0 +1,30 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies / builds (not used, but safe)
+node_modules/
+dist/
+build/
+.out/
+.next/
+
+# Local scratch
+_fix.*
+*.local
